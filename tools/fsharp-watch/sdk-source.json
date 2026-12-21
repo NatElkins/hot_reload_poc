@@ -7,6 +7,6 @@
   "compilerFixture": {
     "repository": "NatElkins/fsharp",
     "branch": "hot-reload-v2",
-    "commit": "10592e35e32457807085f47bc24db66395709ac2"
+    "commit": "125a60c9c121ebf3fff9b754e88f87018cec5be8"
   }
 }
